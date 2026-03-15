@@ -6,13 +6,13 @@ A comprehensive pytest-based test suite for the FakeStore API demonstrating API 
 
 This project addresses the assessment requirements:
 
-1. ✅ **GET /products** - Verify endpoint returns list of products with valid structure
-2. ✅ **GET /products/{id}** - Verify fetching single product by ID returns correct data
-3. ✅ **POST /products** - Verify creating new product returns created object with ID
-4. ✅ **GET /products/categories** - Verify all product categories are returned
-5. ✅ **GET /products/category/{category}** - Verify filtering products by category works correctly
-6. ✅ **Negative test cases** - Invalid product IDs, malformed data, error handling
-7. ✅ **Reusable fixtures and helpers** - Comprehensive test utilities and fixtures
+1. **GET /products** - Verify endpoint returns list of products with valid structure
+2. **GET /products/{id}** - Verify fetching single product by ID returns correct data
+3. **POST /products** - Verify creating new product returns created object with ID
+4. **GET /products/categories** - Verify all product categories are returned
+5. **GET /products/category/{category}** - Verify filtering products by category works correctly
+6. **Negative test cases** - Invalid product IDs, malformed data, error handling
+7. **Reusable fixtures and helpers** - Comprehensive test utilities and fixtures
 
 ## Quick Start
 
@@ -107,7 +107,7 @@ fakestore_api_testing/
     └── assets/                  # Report styling assets
 ```
 
-## 🧪 Test Coverage
+## Test Coverage
 
 ### Core API Tests (`test_products_api.py`)
 - **Positive test cases** for all required endpoints
@@ -152,7 +152,7 @@ fakestore_api_testing/
    - Concurrent request testing
    - Performance benchmarking
 
-## 📊 Test Results Example
+## Test Results Example
 
 ```bash
 $ pytest -v
@@ -176,7 +176,7 @@ test_advanced_scenarios.py::TestPerformanceAndLoad::test_response_time_under_lim
 ============================== 41 passed in 32.46s ==============================
 ```
 
-## 🔧 Configuration
+## Configuration
 
 ### Pytest Configuration (`pytest.ini`)
 - HTML reporting enabled
@@ -198,19 +198,19 @@ test_advanced_scenarios.py::TestPerformanceAndLoad::test_response_time_under_lim
 
 | Requirement | Implementation | Status |
 |-------------|----------------|--------|
-| GET /products validation | `test_get_all_products_*` methods | ✅ Complete |
-| GET /products/{id} validation | `test_get_single_product_*` methods | ✅ Complete |
-| POST /products validation | `test_post_create_product_*` methods | ✅ Complete |
-| PUT /products/{id} validation | `test_put_update_product_*` methods | ✅ Complete |
-| DELETE /products/{id} validation | `test_delete_*` methods | ✅ Complete |
-| GET /products/categories validation | `test_get_categories_*` methods | ✅ Complete |
-| GET /products/category/{category} validation | `test_get_products_by_category_*` methods | ✅ Complete |
-| Negative test cases | Multiple negative tests in both files | ✅ Complete |
-| Reusable fixtures/helpers | `conftest.py` and `test_utils.py` | ✅ Complete |
-| Proper assertions | Comprehensive assertions throughout | ✅ Complete |
-| Error handling | Custom exceptions and retry logic | ✅ Complete |
+| GET /products validation | `test_get_all_products_*` methods | Complete |
+| GET /products/{id} validation | `test_get_single_product_*` methods | Complete |
+| POST /products validation | `test_post_create_product_*` methods | Complete |
+| PUT /products/{id} validation | `test_put_update_product_*` methods | Complete |
+| DELETE /products/{id} validation | `test_delete_*` methods | Complete |
+| GET /products/categories validation | `test_get_categories_*` methods | Complete |
+| GET /products/category/{category} validation | `test_get_products_by_category_*` methods | Complete |
+| Negative test cases | Multiple negative tests in both files | Complete |
+| Reusable fixtures/helpers | `conftest.py` and `test_utils.py` | Complete |
+| Proper assertions | Comprehensive assertions throughout | Complete |
+| Error handling | Custom exceptions and retry logic | Complete |
 
-## 🔍 Test Strategy
+## Test Strategy
 
 ### 1. **Happy Path Testing**
 - Verify all endpoints work with valid data
@@ -231,7 +231,7 @@ test_advanced_scenarios.py::TestPerformanceAndLoad::test_response_time_under_lim
 - Concurrent request handling
 - Error recovery mechanisms
 
-## 🚀 Advanced Features
+## Advanced Features
 
 ### Custom Assertions
 ```python
@@ -257,7 +257,7 @@ def test_get_multiple_products(self, api_client, product_id):
 #Test multiple product IDs
 ```
 
-## 📈 Extensibility
+##  Extensibility
 
 This framework is designed for easy extension:
 
@@ -267,7 +267,7 @@ This framework is designed for easy extension:
 4. **Add reporting**: Extend pytest configuration
 5. **Add authentication**: Add to `FakeStoreAPI` class
 
-## 🐛 Troubleshooting
+##  Troubleshooting
 
 ### Common Issues
 
@@ -287,14 +287,6 @@ This framework is designed for easy extension:
    chmod 755 reports
    ```
 
-### Debug Mode
-```bash
-# Run with debug output
-pytest -v -s --tb=short
-
-# Run specific test with debugging
-pytest test_products_api.py::TestProductsAPI::test_get_all_products_returns_list -v -s
-```
 requirements.txt
 pytest>=7.0.0
 requests>=2.28.0
